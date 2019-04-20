@@ -36,4 +36,8 @@ Founded in 2003, Chrysanthemum Airlines is the leading carrier in China with ext
 * User should not be aware of the Admin or admin operations. Also, each user is an individual user, so one user should not be aware of other users.
 * Admin should be able to access each user's information, except the password.
 # Relations between users and objects
+* User can search for different flights by entering the start, destination, departure time arrival time, etc.
+* Admin can perform CRUD operations for user, flights, airports, etc.
 # Relations between objects and objects
+* A single flight contains the information of airports, i.e. the starting airport and destination airport.
+* A route may contain one or more flights. 
